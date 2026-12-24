@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 680" width="1040" height="680" role="img"><title>Connectors and jumpers on the master module</title>
+<style>text{font-family:Helvetica,Arial,sans-serif;fill:#1f2933}.b{font-weight:bold}.s{font-size:13px}.m{font-size:15px}.h{font-size:19px;font-weight:bold}.w{fill:#fff;font-weight:bold}</style>
+<rect width="1040" height="680" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f2933"/></marker></defs>
+<text x="30.0" y="34.0" class="h" text-anchor="start">Connections on the master (board upright, front view, top right corner)</text>
+<text x="30.0" y="58.0" class="m" text-anchor="start">With three modules the board is mounted rotated by 180°, so this corner is then at the bottom left.</text>
+<rect x="230" y="110" width="572" height="468" fill="#15543a"/>
+<rect x="292.4" y="101.9" width="130" height="80" fill="none" stroke="#fff" stroke-width="2"/>
+<circle cx="390.4" cy="158.4" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<circle cx="390.4" cy="125.3" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<circle cx="357.4" cy="158.4" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<circle cx="357.4" cy="125.3" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<circle cx="324.4" cy="158.4" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<circle cx="324.4" cy="125.3" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<text x="429.4" y="147.9" class="s w" text-anchor="start">J5 (input)</text>
+<circle cx="522.5" cy="237.6" r="11" fill="#ffffff" stroke="#0b2e20"/>
+<circle cx="522.5" cy="270.6" r="11" fill="#ff6b6b" stroke="#0b2e20"/>
+<text x="522.5" y="241.6" class="s b" text-anchor="middle">G</text>
+<text x="522.5" y="300.6" class="s w" text-anchor="middle">PA5</text>
+<circle cx="572.0" cy="237.6" r="11" fill="#ffffff" stroke="#0b2e20"/>
+<circle cx="572.0" cy="270.6" r="11" fill="#ffc93c" stroke="#0b2e20"/>
+<text x="572.0" y="241.6" class="s b" text-anchor="middle">G</text>
+<text x="572.0" y="300.6" class="s w" text-anchor="middle">PA6</text>
+<circle cx="621.6" cy="237.6" r="11" fill="#ffffff" stroke="#0b2e20"/>
+<circle cx="621.6" cy="270.6" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<text x="621.6" y="241.6" class="s b" text-anchor="middle">G</text>
+<text x="621.6" y="300.6" class="s w" text-anchor="middle">PA7</text>
+<circle cx="572.0" cy="448.9" r="11" fill="#ffffff" stroke="#0b2e20"/>
+<circle cx="572.0" cy="482.0" r="11" fill="#7cc4ff" stroke="#0b2e20"/>
+<text x="572.0" y="452.9" class="s b" text-anchor="middle">G</text>
+<text x="572.0" y="512.0" class="s w" text-anchor="middle">PA0</text>
+<circle cx="628.2" cy="448.9" r="11" fill="#ffffff" stroke="#0b2e20"/>
+<circle cx="628.2" cy="482.0" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<text x="628.2" y="452.9" class="s b" text-anchor="middle">G</text>
+<text x="628.2" y="512.0" class="s w" text-anchor="middle">PA1</text>
+<circle cx="337.6" cy="318.0" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<circle cx="370.6" cy="318.0" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<circle cx="403.6" cy="318.0" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<rect x="354.6" y="302.0" width="65.0" height="32" rx="8" fill="#c792ea" fill-opacity=".75" stroke="#fff"/>
+<line x1="323.6" y1="318.0" x2="222.0" y2="318.0" stroke="#1f2933" stroke-width="2"/>
+<text x="214.0" y="314.0" class="m b" text-anchor="end">Switch_Input2 (5 V)</text>
+<text x="214.0" y="333.0" class="s" text-anchor="end">right pair = Master</text>
+<text x="214.0" y="350.0" class="s" text-anchor="end">left pair = Slave</text>
+<circle cx="340.9" cy="412.3" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<circle cx="373.9" cy="412.3" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<circle cx="406.9" cy="412.3" r="11" fill="#d9b45b" stroke="#0b2e20"/>
+<rect x="357.9" y="396.3" width="65.0" height="32" rx="8" fill="#c792ea" fill-opacity=".75" stroke="#fff"/>
+<line x1="326.9" y1="412.3" x2="222.0" y2="412.3" stroke="#1f2933" stroke-width="2"/>
+<text x="214.0" y="408.3" class="m b" text-anchor="end">Switch_Input1 (data)</text>
+<text x="214.0" y="427.3" class="s" text-anchor="end">right pair = Master</text>
+<text x="214.0" y="444.3" class="s" text-anchor="end">left pair = Slave</text>
+<rect x="695.0" y="336.0" width="107.0" height="140" rx="8" fill="#5aa9ff"/>
+<text x="738.0" y="411.0" class="m b" text-anchor="middle">USB-C</text>
+<circle cx="822" cy="130" r="9" fill="#ffffff" stroke="#1f2933"/>
+<text x="838.0" y="135.0" class="s b" text-anchor="start">G = GND (upper pin)</text>
+<circle cx="822" cy="186" r="9" fill="#ff6b6b" stroke="#1f2933"/>
+<text x="838.0" y="191.0" class="s b" text-anchor="start">PA5: push button to GND</text>
+<text x="838.0" y="209.0" class="s" text-anchor="start">short: next, long: music</text>
+<circle cx="822" cy="242" r="9" fill="#ffc93c" stroke="#1f2933"/>
+<text x="838.0" y="247.0" class="s b" text-anchor="start">PA6: module jumper to GND</text>
+<text x="838.0" y="265.0" class="s" text-anchor="start">open: 1, fitted: 3</text>
+<circle cx="822" cy="298" r="9" fill="#7cc4ff" stroke="#1f2933"/>
+<text x="838.0" y="303.0" class="s b" text-anchor="start">PA0: microphone</text>
+<text x="838.0" y="321.0" class="s" text-anchor="start">analogue signal</text>
+<text x="30.0" y="616.0" class="h" text-anchor="start">Debug1 (right edge of the board), pin 1 at the top left</text>
+<rect x="30" y="628" width="229" height="30" rx="5" fill="#7cc4ff" stroke="#1f2933"/>
+<text x="38.0" y="648.0" class="s" text-anchor="start"><tspan class="b">1</tspan> 3.3 V (microphone supply)</text>
+<rect x="267.0" y="628" width="81" height="30" rx="5" fill="#ffc93c" stroke="#1f2933"/>
+<text x="275.0" y="648.0" class="s" text-anchor="start"><tspan class="b">2</tspan> SWDIO</text>
+<rect x="356.0" y="628" width="66" height="30" rx="5" fill="#ffffff" stroke="#1f2933"/>
+<text x="364.0" y="648.0" class="s" text-anchor="start"><tspan class="b">3</tspan> GND</text>
+<rect x="430.2" y="628" width="81" height="30" rx="5" fill="#ffc93c" stroke="#1f2933"/>
+<text x="438.2" y="648.0" class="s" text-anchor="start"><tspan class="b">4</tspan> SWCLK</text>
+<rect x="519.2" y="628" width="66" height="30" rx="5" fill="#ffffff" stroke="#1f2933"/>
+<text x="527.2" y="648.0" class="s" text-anchor="start"><tspan class="b">5</tspan> GND</text>
+<rect x="593.4000000000001" y="628" width="66" height="30" rx="5" fill="#ffffff" stroke="#1f2933"/>
+<text x="601.4" y="648.0" class="s" text-anchor="start"><tspan class="b">9</tspan> GND</text>
+<rect x="667.6000000000001" y="628" width="74" height="30" rx="5" fill="#e3d5f5" stroke="#1f2933"/>
+<text x="675.6" y="648.0" class="s" text-anchor="start"><tspan class="b">10</tspan> NRST</text>
+</svg>
