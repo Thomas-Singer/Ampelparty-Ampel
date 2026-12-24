@@ -18,13 +18,15 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
-#include "dma.h"
 #include "spi.h"
 #include "gpio.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "ws2812b.h"
+#include "audio.h"
+#include "button.h"
+#include "patterns.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -34,7 +36,7 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-#define LED_BRIGHTNESS 50
+#define LED_BRIGHTNESS 50 /* Prozent */
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
@@ -66,6 +68,8 @@ void SystemClock_Config(void);
 int main(void)
 {
   /* USER CODE BEGIN 1 */
+  audio_t audio = {0};
+  uint32_t last_frame;
 
   /* USER CODE END 1 */
 
@@ -87,10 +91,13 @@ int main(void)
 
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
-  MX_DMA_Init();
   MX_SPI1_Init();
   /* USER CODE BEGIN 2 */
   ws2812_init();
+  button_init();
+  audio_init();
+  patterns_init(audio_noise(), module_count());
+  last_frame = HAL_GetTick();
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -100,7 +107,22 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-	  setAllPixelColor(100,0,0);
+    audio_poll();
+
+    switch (button_poll())
+    {
+      case BUTTON_SHORT: patterns_next(); break;
+      case BUTTON_LONG:  patterns_toggle_group(); break;
+      default: break;
+    }
+
+    if (HAL_GetTick() - last_frame >= PATTERN_FRAME_MS)
+    {
+      last_frame += PATTERN_FRAME_MS;
+      audio_frame(&audio);
+      patterns_set_modules(module_count());
+      patterns_render(&audio, LED_BRIGHTNESS);
+    }
   }
   /* USER CODE END 3 */
 }

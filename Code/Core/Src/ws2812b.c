@@ -12,8 +12,9 @@
 #include "ws2812b.h"
 #include "main.h"
 
-#define LED_NO  19
-#define LED_BUFFER_LENGTH (LED_NO*16)
+#define LED_AMM  58
+#define LED_NO  57
+#define LED_BUFFER_LENGTH (LED_AMM*16)
 
 #define std_r 100
 #define std_g 50
@@ -24,13 +25,13 @@ uint8_t update = 0;
 
 
 /** Basic Functions **/
-void encode_byte( uint8_t data, int16_t buffer_index )
+void encode_byte( uint8_t data, uint16_t buffer_index )
 {
    uint8_t encode1;
    uint8_t encode2;
    uint8_t encode3;
    uint8_t encode4;
-   uint8_t help;
+   uint8_t help = 0x00;
    encode1 = 0x00;
    encode2 = 0x00;
    encode3 = 0x00;
@@ -87,12 +88,12 @@ void encode_byte( uint8_t data, int16_t buffer_index )
    ws_buffer[buffer_index++ ] = encode4;
 
 }
-void generate_ws_buffer( uint8_t RData,uint8_t GData,uint8_t BData, int16_t led_no )
+void generate_ws_buffer( uint8_t RData,uint8_t GData,uint8_t BData, uint16_t led_no )
 {
 	//ws2812b
 //G--R--B
 //MSB first
-   int offset = led_no * 12;
+	uint16_t offset = led_no * 12;
    encode_byte( GData, offset);
    encode_byte( RData, offset+4);
    encode_byte( BData, offset+8);
@@ -106,6 +107,12 @@ void send_ws2812b(void)
 	//}//else{
     //HAL_SPI_Transmit( &hspi1, ws_buffer, LED_BUFFER_LENGTH, 300 );
 	//}
+	int i;
+	uint8_t help;
+//	for(i=0;i< LED_NO*12;i++) {
+//		help = ws_buffer[i];
+//		ws_buffer[i+LED_NO*12] = help;
+//	}
 	HAL_SPI_Transmit(&hspi1, ws_buffer, LED_BUFFER_LENGTH, 1000);
  }
 
@@ -115,14 +122,14 @@ void setAllPixelColor(uint8_t r, uint8_t g, uint8_t b)
    for(i=0;i< LED_NO;i++) {
       generate_ws_buffer( r, g, b, i );
    }
-   send_ws2812b();
+   //send_ws2812b();
    update = 1;
    //Send_SPI();
 }
  void setPixelColor(uint16_t n, uint8_t r, uint8_t g, uint8_t b)
  {
    generate_ws_buffer( r, g, b, n );
-   send_ws2812b();
+   //send_ws2812b();
    update = 1;
    //Send_SPI();
 }
@@ -133,6 +140,11 @@ void setAllPixelColor(uint8_t r, uint8_t g, uint8_t b)
 void ws2812_init(void)
 {
 	//HAL_TIM_Base_Start_IT(&htim16);
+	   int i;
+	for (i=0; i<LED_BUFFER_LENGTH; i++){
+		ws_buffer[i] = 0x00;
+	}
+
    uint8_t buffer0[2] = { 0, 0 };
    HAL_SPI_Transmit(&hspi1, buffer0, 1, 1000);
    /* Clear all LEDs */

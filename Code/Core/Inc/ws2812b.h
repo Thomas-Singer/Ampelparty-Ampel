@@ -4,8 +4,8 @@
 #include <stdint.h>
 #include <stdbool.h>
 
-void encode_byte( uint8_t data, int16_t buffer_index );
-void generate_ws_buffer( uint8_t RData,uint8_t GData,uint8_t BData, int16_t led_no );
+void encode_byte( uint8_t data, uint16_t buffer_index );
+void generate_ws_buffer( uint8_t RData,uint8_t GData,uint8_t BData, uint16_t led_no );
 void send_ws2812b(void);
 void setAllPixelColor(uint8_t r, uint8_t g, uint8_t b);
 void setPixelColor(uint16_t n, uint8_t r, uint8_t g, uint8_t b);
